@@ -1,0 +1,6 @@
+name = "doubao-nobel-single-atom-catalysis-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
